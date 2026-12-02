@@ -138,6 +138,22 @@ void test3() {
 }
 
 /*******************************************************************************
+ * @brief Self-test implementation #4
+ * @returns void
+ *******************************************************************************/
+static void test4() {
+    // testcase #4
+    // array = [10,20,30,40,50] , Value = 10
+    // should return 0 (first element, boundary case)
+    std::vector<uint64_t> arr = {{10, 20, 30, 40, 50}};
+    uint64_t expected_ans = 0;
+    uint64_t derived_ans = search::binary_search::binarySearch(arr, 10);
+    std::cout << "Test #4: ";
+    assert(derived_ans == expected_ans);
+    std::cout << "Passed!" << std::endl;
+}
+
+/*******************************************************************************
  * @brief Main function
  * @returns 0 on exit
  *******************************************************************************/
@@ -145,6 +161,7 @@ int main() {
     test1();  // run self-test implementation #1
     test2();  // run self-test implementation #2
     test3();  // run self-test implementation #3
+    test4();  // run self-test implementation #4
 
     return 0;
 }
